@@ -1,5 +1,11 @@
 Welcome to the Mjolnir-Launcher wiki!
 
+請選擇你查看的語言
+
+- [繁體中文]()
+- [English]()
+
+
 啟動器 使用說明
 
 - 此Docs面向一般使用者的疑問與操作說明
