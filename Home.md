@@ -1,4 +1,3 @@
-# Mjolnir Launcher
 Welcome to the Mjolnir-Launcher wiki!
 
 啟動器 使用說明
